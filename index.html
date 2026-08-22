@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Detail — Премиальный детейлинг автомобилей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка / Навигация -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">APEX<span>DETAIL</span></div>
+            <nav>
+                <a href="#services">Услуги</a>
+                <a href="#gallery">Работы</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <a href="#booking" class="btn-nav">Записаться</a>
+        </div>
+    </header>
+
+    <!-- Главный банер (Hero Section) -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <!-- ВСТАВЬТЕ ССЫЛКУ НА ГЛАВНОЕ ФОТО (ФОН) В СТИЛЯХ style.css (блок .hero) -->
+        <div class="container hero-content">
+            <h1>Идеальный блеск и защита вашего авто</h1>
+            <p>Профессиональная полировка, керамика и химчистка в Москве со 100% гарантией качества.</p>
+            <a href="#booking" class="btn-main">Записаться на осмотр</a>
+        </div>
+    </section>
+
+    <!-- Услуги и цены -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши Услуги</h2>
+            <div class="cards-grid">
+                
+                <div class="card">
+                    <!-- ВСТАВЬТЕ ССЫЛКУ НА КАРТИНКУ УСЛУГИ 1 -->
+                    <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=600&q=80" alt="Полировка кузова" class="card-img">
+                    <div class="card-body">
+                        <h3>Восстановительная полировка</h3>
+                        <p>Удаление до 95% царапин, возвращение глубокого цвета и зеркального блеска.</p>
+                        <div class="card-footer">
+                            <span class="price">от 15 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <!-- ВСТАВЬТЕ ССЫЛКУ НА КАРТИНКУ УСЛУГИ 2 -->
+                    <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80" alt="Керамика" class="card-img">
+                    <div class="card-body">
+                        <h3>Керамическое покрытие</h3>
+                        <p>Нанесение 9H керамики. Защита от реагентов, выгорания и мощный гидрофобный эффект.</p>
+                        <div class="card-footer">
+                            <span class="price">от 25 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <!-- ВСТАВЬТЕ ССЫЛКУ НА КАРТИНКУ УСЛУГИ 3 -->
+                    <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=600&q=80" alt="Химчистка" class="card-img">
+                    <div class="card-body">
+                        <h3>Детейлинг химчистка</h3>
+                        <p>Глубокая очистка каждого сантиметра салона с разбором и озонацией воздуха.</p>
+                        <div class="card-footer">
+                            <span class="price">от 12 000 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок записи (Форма) -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking-box">
+                <h2>Запишитесь на бесплатную оценку</h2>
+                <p>Оставьте данные, и наш мастер перезвонит вам в течение 15 минут</p>
+                <form id="contactForm">
+                    <input type="text" id="nameInput" placeholder="Ваше имя" required>
+                    <input type="tel" id="phoneInput" placeholder="Ваш номер телефона" required>
+                    <button type="submit" class="btn-main">Отправить заявку</button>
+                </form>
+                <p id="successMsg" class="success-message">Заявка принята! Скоро мы свяжемся с вами.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал / Контакты -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>APEX DETAIL</h3>
+                <p>Уход за авто премиум-класса.</p>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>📍 г. Москва, ул. Автозаводская, д. 18</p>
+                <p>📞 +7 (999) 000-00-00</p>
+                <p>✉️ info@apexdetail.ru</p>
+            </div>
+            <div>
+                <h4>Время работы</h4>
+                <p>Пн — Вс: с 09:00 до 21:00</p>
+                <p>Без выходных</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
